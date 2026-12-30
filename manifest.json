@@ -1,0 +1,146 @@
+{
+ "launch": "2026-12-01",
+ "collectionVersion": 1,
+ "cycles": [
+  {
+   "cycle": 1,
+   "start": "2026-12-01",
+   "order": [
+    "alfred-tennyson-001",
+    "william-blake-002",
+    "william-blake-001",
+    "verso-001",
+    "emily-dickinson-001",
+    "christina-rossetti-001"
+   ]
+  },
+  {
+   "cycle": 2,
+   "start": "2026-12-07",
+   "order": [
+    "william-blake-001",
+    "william-blake-002",
+    "emily-dickinson-001",
+    "christina-rossetti-001",
+    "alfred-tennyson-001",
+    "verso-001"
+   ]
+  },
+  {
+   "cycle": 3,
+   "start": "2026-12-13",
+   "order": [
+    "alfred-tennyson-001",
+    "verso-001",
+    "christina-rossetti-001",
+    "william-blake-002",
+    "emily-dickinson-001",
+    "william-blake-001"
+   ]
+  },
+  {
+   "cycle": 4,
+   "start": "2026-12-19",
+   "order": [
+    "emily-dickinson-001",
+    "william-blake-001",
+    "alfred-tennyson-001",
+    "william-blake-002",
+    "verso-001",
+    "christina-rossetti-001"
+   ]
+  },
+  {
+   "cycle": 5,
+   "start": "2026-12-25",
+   "order": [
+    "verso-001",
+    "william-blake-001",
+    "christina-rossetti-001",
+    "emily-dickinson-001",
+    "alfred-tennyson-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 6,
+   "start": "2026-12-31",
+   "order": [
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 1,
+   "start": "2027-01-01",
+   "order": [
+    "emily-dickinson-001",
+    "william-blake-001",
+    "verso-001",
+    "alfred-tennyson-001",
+    "christina-rossetti-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 2,
+   "start": "2027-01-07",
+   "order": [
+    "verso-001",
+    "christina-rossetti-001",
+    "william-blake-001",
+    "alfred-tennyson-001",
+    "emily-dickinson-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 3,
+   "start": "2027-01-13",
+   "order": [
+    "emily-dickinson-001",
+    "william-blake-001",
+    "verso-001",
+    "alfred-tennyson-001",
+    "christina-rossetti-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 4,
+   "start": "2027-01-19",
+   "order": [
+    "christina-rossetti-001",
+    "alfred-tennyson-001",
+    "emily-dickinson-001",
+    "william-blake-001",
+    "verso-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 5,
+   "start": "2027-01-25",
+   "order": [
+    "christina-rossetti-001",
+    "alfred-tennyson-001",
+    "verso-001",
+    "emily-dickinson-001",
+    "william-blake-001",
+    "william-blake-002"
+   ]
+  },
+  {
+   "cycle": 6,
+   "start": "2027-01-31",
+   "order": [
+    "christina-rossetti-001",
+    "alfred-tennyson-001",
+    "verso-001",
+    "emily-dickinson-001",
+    "william-blake-001",
+    "william-blake-002"
+   ]
+  }
+ ],
+ "pending": []
+}
